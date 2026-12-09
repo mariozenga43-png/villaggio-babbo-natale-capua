@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Villaggio di Babbo Natale • Programma Ufficiale | Villa Comunale di Capua</title>
+    <meta name="description" content="Programma ufficiale de Il Villaggio di Babbo Natale nella Villa Comunale di Capua (Via Ferdinando Palasciano, Capua 81043). Dal 19 Dicembre al 06 Gennaio.">
+
+    <!-- Google Fonts: Mountains of Christmas (fiabesco natalizio), Cinzel Decorative, Lora e Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Mountains+of+Christmas:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: {
+                            50: '#FFFEFA',
+                            100: '#FBF7EE',
+                            200: '#F4ECDC',
+                            300: '#E8DBC2',
+                        },
+                        crimson: {
+                            950: '#3B060D',
+                            900: '#5C0B16',
+                            800: '#7D1120',
+                            700: '#9E182B',
+                            600: '#BD2036',
+                        },
+                        antique: {
+                            300: '#F3D48B',
+                            400: '#E2B44F',
+                            500: '#C69128',
+                            600: '#9E6E14',
+                            700: '#78500A',
+                        },
+                        evergreen: {
+                            800: '#163D2A',
+                            900: '#0E291C',
+                        }
+                    },
+                    fontFamily: {
+                        christmas: ['"Mountains of Christmas"', 'cursive'],
+                        cinzel: ['"Cinzel Decorative"', 'serif'],
+                        playfair: ['Lora', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'poster': '0 20px 50px -12px rgba(92, 11, 22, 0.14)',
+                        'card-soft': '0 14px 36px -8px rgba(92, 11, 22, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome per icone essenziali -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #071318;
+            color: #FBF7EE;
+            background-image:
+                radial-gradient(ellipse at 50% 0%, rgba(226, 180, 79, 0.24) 0%, rgba(22, 61, 42, 0.45) 38%, transparent 72%),
+                radial-gradient(circle at 15% 25%, rgba(14, 41, 28, 0.85) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(15, 29, 46, 0.85) 0%, transparent 55%),
+                linear-gradient(180deg, #07131A 0%, #0B211C 45%, #08151D 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        /* Stelle scintillanti soffuse sullo sfondo notturno */
+        .starfield-overlay {
+            background-image:
+                radial-gradient(1.5px 1.5px at 12% 8%, rgba(255, 248, 220, 0.75) 50%, transparent 100%),
+                radial-gradient(1px 1px at 28% 16%, rgba(243, 212, 139, 0.65) 50%, transparent 100%),
+                radial-gradient(2px 2px at 44% 6%, rgba(255, 255, 255, 0.8) 50%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 67% 14%, rgba(243, 212, 139, 0.7) 50%, transparent 100%),
+                radial-gradient(1px 1px at 84% 9%, rgba(255, 248, 220, 0.75) 50%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 92% 24%, rgba(243, 212, 139, 0.6) 50%, transparent 100%),
+                radial-gradient(1px 1px at 8% 32%, rgba(255, 255, 255, 0.6) 50%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 76% 42%, rgba(243, 212, 139, 0.5) 50%, transparent 100%),
+                radial-gradient(1px 1px at 22% 58%, rgba(255, 248, 220, 0.5) 50%, transparent 100%);
+            background-size: 650px 520px;
+            animation: twinkleStars 7s ease-in-out infinite alternate;
+        }
+
+        @keyframes twinkleStars {
+            0% { opacity: 0.55; }
+            100% { opacity: 0.95; }
+        }
+
+        /* Cornice luminosa per l'apertura con il Logo Ufficiale */
+        .hero-night-frame {
+            background: radial-gradient(ellipse at 50% 35%, rgba(26, 66, 48, 0.78) 0%, rgba(10, 25, 31, 0.9) 75%);
+            backdrop-filter: blur(10px);
+            border: 1.5px solid rgba(226, 180, 79, 0.55);
+            box-shadow:
+                inset 0 0 0 5px rgba(255, 254, 250, 0.04),
+                inset 0 0 38px rgba(226, 180, 79, 0.14),
+                0 24px 60px -12px rgba(0, 0, 0, 0.65),
+                0 0 45px rgba(226, 180, 79, 0.14);
+        }
+
+        .night-panel {
+            background: rgba(11, 28, 32, 0.78);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 180, 79, 0.35);
+            box-shadow: 0 18px 42px -10px rgba(0, 0, 0, 0.55);
+        }
+
+        .day-card-frame {
+            background-color: #FFFEFA;
+            color: #2B070C;
+            border: 2px solid rgba(226, 180, 79, 0.72);
+            box-shadow:
+                inset 0 0 0 4px #FFFEFA,
+                inset 0 0 0 5px rgba(198, 145, 40, 0.28),
+                0 24px 55px -10px rgba(0, 0, 0, 0.65),
+                0 0 30px rgba(226, 180, 79, 0.16);
+        }
+
+        @keyframes fadeSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-day-reveal {
+            animation: fadeSlideUp 0.28s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-antique-400 selection:text-crimson-950 relative overflow-x-hidden">
+
+    <!-- Livello stelle scintillanti e Canvas neve cadente soffice -->
+    <div class="starfield-overlay fixed inset-0 pointer-events-none z-0" aria-hidden="true"></div>
+    <canvas id="snow-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0" aria-hidden="true"></canvas>
+
+    <!-- =====================================================================
+         HERO / MANIFESTO UFFICIALE CON IL LOGO PROTAGONISTA ASSOLUTO
+         ===================================================================== -->
+    <header class="relative z-10 pt-6 pb-8 sm:pt-10 sm:pb-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto hero-night-frame rounded-3xl px-5 py-8 sm:px-12 sm:py-11 text-center relative overflow-hidden">
+            
+            <!-- Bagliore dorato caldo dietro il logo -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[85%] h-64 bg-antique-400/15 blur-3xl rounded-full pointer-events-none"></div>
+
+            <!-- Fregi angolari dorati decorativi -->
+            <div class="hidden sm:block absolute top-5 left-5 w-10 h-10 border-t-2 border-l-2 border-antique-400/70 rounded-tl-lg pointer-events-none"></div>
+            <div class="hidden sm:block absolute top-5 right-5 w-10 h-10 border-t-2 border-r-2 border-antique-400/70 rounded-tr-lg pointer-events-none"></div>
+            <div class="hidden sm:block absolute bottom-5 left-5 w-10 h-10 border-b-2 border-l-2 border-antique-400/70 rounded-bl-lg pointer-events-none"></div>
+            <div class="hidden sm:block absolute bottom-5 right-5 w-10 h-10 border-b-2 border-r-2 border-antique-400/70 rounded-br-lg pointer-events-none"></div>
+
+            <!-- Date ufficiali ben visibili -->
+            <div class="relative z-10 inline-flex items-center justify-center gap-3 px-5 py-1.5 rounded-full bg-crimson-950/80 border border-antique-400/50 shadow-md mb-4">
+                <i class="fa-solid fa-star text-antique-300 text-xs"></i>
+                <span class="font-christmas font-bold text-xl sm:text-2xl tracking-wide text-antique-300">
+                    Dal 19 Dicembre al 06 Gennaio
+                </span>
+                <i class="fa-solid fa-star text-antique-300 text-xs"></i>
+            </div>
+
+            <!-- LOGO UFFICIALE IN GRANDISSIMA EVIDENZA -->
+            <div class="relative z-10 max-w-2xl mx-auto my-2 sm:my-3">
+                <img 
+                    src="logo.png" 
+                    alt="Il Villaggio di Babbo Natale - Villa Comunale di Capua" 
+                    class="w-full max-w-xl mx-auto h-auto object-contain drop-shadow-[0_14px_28px_rgba(0,0,0,0.65)]"
+                    onerror="this.style.display='none'; document.getElementById('official-logo-svg-hero').classList.remove('hidden');"
+                >
+
+                <!-- ILLUSTRAZIONE VETTORIALE AD ALTA FEDELTÀ DEL LOGO UFFICIALE -->
+                <div id="official-logo-svg-hero" class="hidden w-full max-w-2xl mx-auto">
+                    <svg viewBox="0 0 860 465" class="w-full h-auto drop-shadow-[0_14px_24px_rgba(59,6,13,0.25)]" role="img" aria-label="Logo Ufficiale Il Villaggio di Babbo Natale">
+                        <defs>
+                            <linearGradient id="foilGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF8DC"/>
+                                <stop offset="32%" stop-color="#F7C95C"/>
+                                <stop offset="68%" stop-color="#D49222"/>
+                                <stop offset="100%" stop-color="#FFE89E"/>
+                            </linearGradient>
+                            <linearGradient id="brickWall" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#8F5A1B"/>
+                                <stop offset="50%" stop-color="#4D2C0A"/>
+                                <stop offset="100%" stop-color="#2B070C"/>
+                            </linearGradient>
+                            <linearGradient id="crimsonShield" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#9B1526"/>
+                                <stop offset="55%" stop-color="#6B0A16"/>
+                                <stop offset="100%" stop-color="#3B040B"/>
+                            </linearGradient>
+                            <linearGradient id="hatCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#E6243A"/>
+                                <stop offset="60%" stop-color="#A61021"/>
+                                <stop offset="100%" stop-color="#660712"/>
+                            </linearGradient>
+                            <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#FFF9C4" stop-opacity="0.95"/>
+                                <stop offset="50%" stop-color="#F5B841" stop-opacity="0.45"/>
+                                <stop offset="100%" stop-color="#F5B841" stop-opacity="0"/>
+                            </radialGradient>
+                            <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="120%">
+                                <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#290307" flood-opacity="0.8"/>
+                            </filter>
+                        </defs>
+
+                        <!-- Alone luminoso dietro i bastioni della Villa Comunale -->
+                        <ellipse cx="430" cy="180" rx="350" ry="115" fill="url(#lanternGlow)" opacity="0.65"/>
+
+                        <!-- PINI MARITTIMI E ALBERI SUI BASTIONI DELLA VILLA COMUNALE DI CAPUA -->
+                        <g fill="#12301B" stroke="#F5B841" stroke-width="2.5">
+                            <rect x="184" y="142" width="8" height="32" fill="#D99726" stroke="none"/>
+                            <path d="M144,144 C138,120 232,120 226,144 C205,150 165,150 144,144 Z"/>
+                            <path d="M250,170 L256,105 L268,105 L274,170 Z" fill="#E3A530" stroke="none"/>
+                            <path d="M192,107 C184,72 338,72 330,107 C298,118 224,118 192,107 Z"/>
+                            <path d="M332,152 C324,116 420,116 412,152 Z"/>
+                            <path d="M422,146 C416,104 530,104 524,146 Z"/>
+                            <path d="M586,170 L592,116 L602,116 L608,170 Z" fill="#E3A530" stroke="none"/>
+                            <path d="M544,118 C538,90 654,90 648,118 C620,126 572,126 544,118 Z"/>
+                            <polygon points="692,66 666,106 679,106 656,140 671,140 648,176 736,176 713,140 728,140 705,106 718,106"/>
+                        </g>
+
+                        <!-- BASTIONI STORICI IN MATTONI DELLA VILLA COMUNALE -->
+                        <g stroke="url(#foilGold)" stroke-width="3.2" stroke-linejoin="round">
+                            <polygon points="128,194 286,158 286,236 112,256" fill="url(#brickWall)"/>
+                            <polygon points="286,158 408,165 408,236 286,236" fill="url(#brickWall)"/>
+                            <polygon points="408,150 478,150 508,165 508,236 408,236" fill="url(#brickWall)"/>
+                            <polygon points="508,165 648,160 648,236 508,236" fill="url(#brickWall)"/>
+                            <polygon points="648,160 748,186 776,276 648,256" fill="url(#brickWall)"/>
+                        </g>
+
+                        <!-- Ringhiera dorata dei bastioni -->
+                        <path d="M132,186 L286,150 L408,157 L408,142 L478,142 L508,157 L648,152 L744,178" fill="none" stroke="#FFE082" stroke-width="2.6"/>
+
+                        <!-- LAMPIONI CLASSICI ILLUMINATI LUNGO LE MURA -->
+                        <g>
+                            <circle cx="176" cy="166" r="20" fill="url(#lanternGlow)"/>
+                            <circle cx="288" cy="136" r="26" fill="url(#lanternGlow)"/>
+                            <circle cx="406" cy="128" r="28" fill="url(#lanternGlow)"/>
+                            <circle cx="522" cy="132" r="28" fill="url(#lanternGlow)"/>
+                            <circle cx="640" cy="138" r="26" fill="url(#lanternGlow)"/>
+                        </g>
+                        <g fill="#FFF7C2" stroke="#D99726" stroke-width="1.5">
+                            <rect x="174" y="170" width="4" height="16" fill="#F5B841" stroke="none"/>
+                            <polygon points="170,160 182,160 179,170 173,170"/>
+                            <rect x="286" y="140" width="4" height="18" fill="#F5B841" stroke="none"/>
+                            <polygon points="281,128 295,128 292,140 284,140"/>
+                            <rect x="404" y="132" width="5" height="20" fill="#F5B841" stroke="none"/>
+                            <polygon points="398,118 415,118 411,132 402,132"/>
+                            <rect x="520" y="136" width="5" height="20" fill="#F5B841" stroke="none"/>
+                            <polygon points="514,122 531,122 527,136 518,136"/>
+                            <rect x="638" y="142" width="4" height="18" fill="#F5B841" stroke="none"/>
+                            <polygon points="633,130 647,130 644,142 636,142"/>
+                        </g>
+
+                        <!-- SCUDO ROSSO RUBINO DI SFONDO AL TITOLO -->
+                        <path d="M104,242 Q430,220 756,242 L782,368 Q430,400 78,368 Z" fill="url(#crimsonShield)" stroke="url(#foilGold)" stroke-width="3.8"/>
+
+                        <!-- SCRITTA "Il Villaggio di" -->
+                        <text x="448" y="256" text-anchor="middle" font-family="'Lora', Georgia, serif" font-weight="700" font-size="60" fill="url(#foilGold)" stroke="#3B040B" stroke-width="1.6" filter="url(#logoShadow)" letter-spacing="1">
+                            Il Villaggio di
+                        </text>
+
+                        <!-- SCRITTA PRINCIPALE "Babbo Natale" -->
+                        <text x="456" y="362" text-anchor="middle" font-family="'Lora', Georgia, serif" font-style="italic" font-weight="700" font-size="114" fill="url(#foilGold)" stroke="#590711" stroke-width="3.2" filter="url(#logoShadow)">
+                            Babbo Natale
+                        </text>
+
+                        <!-- CAPPELLO DI BABBO NATALE SULLA LETTERA 'B' -->
+                        <g transform="translate(60, 186) rotate(-8)">
+                            <path d="M98,12 C54,14 14,50 8,112 L36,118 C46,76 74,58 116,58 Z" fill="url(#hatCrimson)" stroke="#590711" stroke-width="2.2"/>
+                            <circle cx="16" cy="122" r="19" fill="#FFFEFA" stroke="#D9CFC1" stroke-width="2"/>
+                            <rect x="54" y="44" width="118" height="29" rx="14.5" transform="rotate(14 112 58)" fill="#FFFEFA" stroke="#D9CFC1" stroke-width="2"/>
+                        </g>
+
+                        <!-- NASTRO DORATO INFERIORE E STELLA COMETA -->
+                        <path d="M136,410 Q310,372 430,400 Q550,372 746,370 Q572,400 430,414 Q300,400 136,410 Z" fill="url(#foilGold)" filter="url(#logoShadow)"/>
+                        <g transform="translate(430, 400)">
+                            <polygon points="0,-34 7,-9 32,0 7,9 0,34 -7,9 -32,0 -7,-9" fill="#FFF9DB" stroke="#D99726" stroke-width="1.5"/>
+                            <polygon points="-17,-17 -3,-4 17,-17 4,-3 17,17 3,4 -17,17 -4,3" fill="#F8C654"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Intestazione Programma & Location -->
+            <div class="relative z-10 max-w-2xl mx-auto mt-2 space-y-2">
+                <h1 class="font-christmas text-3xl sm:text-5xl font-bold tracking-wide text-ivory-50 drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)]">
+                    Il Programma Ufficiale
+                </h1>
+                <p class="text-sm sm:text-base text-ivory-200 font-semibold">
+                    <i class="fa-solid fa-location-dot text-antique-400 mr-1.5"></i>
+                    Villa Comunale • Via Ferdinando Palasciano, Capua (CE) 81043
+                </p>
+            </div>
+
+            <!-- Divisore ornamentale -->
+            <div class="relative z-10 flex items-center justify-center gap-3 my-5">
+                <span class="h-px w-16 sm:w-28 bg-antique-400/50"></span>
+                <i class="fa-solid fa-snowflake text-antique-300 text-xs"></i>
+                <span class="h-px w-16 sm:w-28 bg-antique-400/50"></span>
+            </div>
+
+            <!-- Patrocini Sintetici nell'Intestazione -->
+            <div class="relative z-10 flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs text-ivory-200/90 font-semibold">
+                <span class="tracking-[0.22em] font-cinzel font-bold text-antique-300">S · P · Q · C</span>
+                <span class="text-antique-400/60">|</span>
+                <span class="uppercase tracking-wider">BCC Terra di Lavoro • S. Vincenzo de' Paoli</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         SELETTORE INTERATTIVO A TASTI PER I 19 GIORNI + VISUALIZZAZIONE SINGOLO GIORNO
+         ===================================================================== -->
+    <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        
+        <!-- Pannello Tasti Giorni -->
+        <section aria-label="Scegli il giorno del programma" class="night-panel rounded-3xl p-4 sm:p-6 mb-8">
+            <div class="text-center mb-4">
+                <p class="font-christmas text-2xl sm:text-3xl font-bold text-antique-300 drop-shadow-sm">
+                    Tocca un giorno per scoprire il programma
+                </p>
+            </div>
+
+            <!-- Griglia di tasti cliccabili per tutte le 19 giornate (19 Dic - 06 Gen) -->
+            <div id="days-buttons-grid" class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-10 gap-2 sm:gap-2.5">
+                <!-- Popolato da JS con tasti interattivi -->
+            </div>
+        </section>
+
+        <!-- Barra Navigazione Precedente / Successivo -->
+        <div class="flex items-center justify-between gap-3 mb-5">
+            <button 
+                id="btn-prev-day" 
+                type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-evergreen-900/90 hover:bg-crimson-800 text-ivory-50 border border-antique-400/45 font-bold text-xs sm:text-sm transition-all shadow-md disabled:opacity-35 disabled:pointer-events-none cursor-pointer"
+            >
+                <i class="fa-solid fa-chevron-left text-xs text-antique-300"></i>
+                <span>Giorno precedente</span>
+            </button>
+
+            <span id="day-counter-badge" class="font-christmas font-bold text-xl sm:text-2xl text-antique-300 drop-shadow">
+                19 DICEMBRE
+            </span>
+
+            <button 
+                id="btn-next-day" 
+                type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-evergreen-900/90 hover:bg-crimson-800 text-ivory-50 border border-antique-400/45 font-bold text-xs sm:text-sm transition-all shadow-md disabled:opacity-35 disabled:pointer-events-none cursor-pointer"
+            >
+                <span>Giorno successivo</span>
+                <i class="fa-solid fa-chevron-right text-xs text-antique-300"></i>
+            </button>
+        </div>
+
+        <!-- Scheda in primo piano del singolo giorno cliccato -->
+        <section id="selected-day-display" aria-live="polite">
+            <!-- Popolato dinamicamente al clic sul tasto del giorno -->
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER UFFICIALE CON LOGO DEL VILLAGGIO, LOCATION E PARTNER
+         ===================================================================== -->
+    <footer class="relative z-10 bg-crimson-950/95 text-ivory-100 border-t-2 border-antique-400/60 mt-4">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-8 border-b border-antique-500/25">
+                
+                <!-- Colonna 1: Logo Ufficiale del Villaggio -->
+                <div class="md:col-span-5 flex flex-col items-center md:items-start text-center md:text-left">
+                    <div class="w-60 sm:w-64 mb-3">
+                        <img 
+                            src="logo.png" 
+                            alt="Il Villaggio di Babbo Natale - Capua" 
+                            class="w-full h-auto object-contain"
+                            onerror="this.style.display='none'; document.getElementById('footer-logo-svg').classList.remove('hidden');"
+                        >
+                        <!-- Fallback vettoriale nel Footer -->
+                        <div id="footer-logo-svg" class="hidden">
+                            <svg viewBox="0 0 860 465" class="w-full h-auto" role="img" aria-label="Logo Il Villaggio di Babbo Natale">
+                                <path d="M104,242 Q430,220 756,242 L782,368 Q430,400 78,368 Z" fill="#6B0A16" stroke="#E2B44F" stroke-width="4"/>
+                                <text x="448" y="256" text-anchor="middle" font-family="'Lora', serif" font-weight="700" font-size="60" fill="#F7C95C">Il Villaggio di</text>
+                                <text x="456" y="362" text-anchor="middle" font-family="'Lora', serif" font-style="italic" font-weight="700" font-size="114" fill="#F7C95C">Babbo Natale</text>
+                                <path d="M136,410 Q310,372 430,400 Q550,372 746,370 Q572,400 430,414 Q300,400 136,410 Z" fill="#F7C95C"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="font-christmas text-xl text-antique-300">
+                        Dal 19 Dicembre al 06 Gennaio
+                    </p>
+                </div>
+
+                <!-- Colonna 2: Location -->
+                <div class="md:col-span-4 text-center md:text-left space-y-3">
+                    <h2 class="font-christmas text-2xl font-bold text-antique-300">
+                        Dove Siamo
+                    </h2>
+                    <p class="text-sm text-ivory-100/90 leading-relaxed">
+                        <strong>Villa Comunale</strong><br>
+                        Via Ferdinando Palasciano, Capua 81043
+                    </p>
+                    <div class="pt-1">
+                        <a 
+                            href="https://www.google.com/maps/search/?api=1&query=Villa+Comunale+Via+Ferdinando+Palasciano+Capua+81043" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-antique-500 hover:bg-antique-400 text-crimson-950 font-bold text-xs uppercase tracking-wider transition-colors shadow-md"
+                        >
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Apri su Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Colonna 3: Patrocini & Partner Ufficiali -->
+                <div class="md:col-span-3 flex flex-col items-center md:items-end text-center md:text-right space-y-3">
+                    <div class="px-4 py-3 rounded-2xl bg-crimson-900/70 border border-antique-500/30 w-full">
+                        <span class="block font-cinzel font-extrabold text-base tracking-[0.28em] text-antique-300">
+                            S · P · Q · C
+                        </span>
+                        <span class="block text-[11px] uppercase tracking-wider text-ivory-200/80 mt-0.5">
+                            Città di Capua
+                        </span>
+                    </div>
+                    <div class="px-4 py-3 rounded-2xl bg-crimson-900/70 border border-antique-500/30 w-full">
+                        <span class="block font-cinzel font-bold text-xs uppercase tracking-wider text-antique-300">
+                            BCC Terra di Lavoro
+                        </span>
+                        <span class="block text-[10px] uppercase tracking-wider text-ivory-200/80 mt-0.5">
+                            S. Vincenzo de' Paoli • Gruppo BCC Iccrea
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-ivory-200/65">
+                <p>Il Villaggio di Babbo Natale — Villa Comunale di Capua</p>
+                <p>Dal 19 Dicembre al 06 Gennaio</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         SCRIPT DI GESTIONE DEI 19 TASTI GIORNO E DEL PROGRAMMA SINGOLO
+         ===================================================================== -->
+    <script>
+        /**
+         * PROGRAMMA UFFICIALE COMPLETO E FEDELE AL PDF ALLEGATO (19 GIORNI)
+         */
+        const programDays = [
+            {
+                id: "19-dic",
+                dayNum: "19",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 22:00",
+                theme: "INAUGURAZIONE - LA MAGIA DEL NATALE HA INIZIO",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "16:00 - 18:00", text: "Il Presepe Vivente.", highlight: true },
+                    { time: "18:00", text: "Accensione dell'Albero! Spettacolo a cura di Graziella di Rauso.", highlight: true },
+                    { time: "19:30 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "20-dic",
+                dayNum: "20",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 22:00",
+                theme: "UN VILLAGGIO DA FAVOLA",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 12:30 / 16:00 - 18:00", text: "Il Presepe Vivente.", highlight: true },
+                    { time: "19:00 / 19:30", text: "Spettacolo a cura di Graziella di Rauso.", highlight: true },
+                    { time: "19:30 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "21-dic",
+                dayNum: "21",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "17:00 / 22:00",
+                theme: "ASPETTANDO IL NATALE",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "17:00 / 22:00", text: "DJ SET." },
+                    { time: "19:00 / 20:00", text: "BABBO NATALE GIFT — Regali e gadget in omaggio per i più piccoli.", highlight: true }
+                ]
+            },
+            {
+                id: "22-dic",
+                dayNum: "22",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "17:00 / 22:00",
+                theme: "LA FABBRICA DEL CIOCCOLATO CON WILLY WONKA",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "17:00 / 22:00", text: "DJ SET." },
+                    { time: "18:30 / 22:00", text: "La FABBRICA DEL CIOCCOLATO — Willy Wonka varcherà i cancelli del Villaggio per dare inizio alla discesa di Cioccolato che sarà poi disponibile tutti i giorni successivi.", highlight: true }
+                ]
+            },
+            {
+                id: "23-dic",
+                dayNum: "23",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 22:00",
+                theme: "NA TOMBOLATA SCUSTUMATA",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "18:00 / 19:00", text: "DJ SET." },
+                    { time: "19:00 / 20:00", text: "Tombolata Scostumata con Cerasella & Marruzzella.", highlight: true },
+                    { time: "20:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "24-dic",
+                dayNum: "24",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 17:00",
+                theme: "LA VIGILIA MAGICA",
+                schedule: [
+                    { time: "10:30 - 17:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 17:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "10:30 / 17:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "25-dic",
+                dayNum: "25",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 12:30",
+                theme: "È ARRIVATO IL NATALE!",
+                schedule: [
+                    { time: "10:30 - 12:30", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 / 12:30", text: "DJ SET." },
+                    { time: "11:00 / 12:00", text: "BABBO NATALE GIFT — Regali e gadget in omaggio per i più piccoli.", highlight: true }
+                ]
+            },
+            {
+                id: "26-dic",
+                dayNum: "26",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 22:00",
+                theme: "CHRISTMAS CELEBRATION",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "18:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "27-dic",
+                dayNum: "27",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 22:00",
+                theme: "IL REGNO DEGLI ELFI",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "10:30 - 12:30 / 16:00 - 18:00", text: "Il Presepe Vivente.", highlight: true },
+                    { time: "11:00 - 12:00 / 18:00 - 19:00", text: "L'Arrivo degli Elfi al Villaggio.", highlight: true },
+                    { time: "18:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "28-dic",
+                dayNum: "28",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "17:00 / 22:00",
+                theme: "IL NATALE CONTINUA",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "17:00 / 22:00", text: "DJ SET." },
+                    { time: "19:00 / 20:00", text: "BABBO NATALE GIFT — Regali e gadget in omaggio per i più piccoli.", highlight: true }
+                ]
+            },
+            {
+                id: "29-dic",
+                dayNum: "29",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "17:00 / 22:00",
+                theme: "SOGNI SOTTO L'ALBERO",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "17:00 / 22:00", text: "DJ SET." },
+                    { time: "19:00 - 20:00", text: "I sogni dei Bambini — Scrivi il tuo desiderio, appendilo all'albero e crea i buoni propositi per il 2027.", highlight: true }
+                ]
+            },
+            {
+                id: "30-dic",
+                dayNum: "30",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "17:00 / 22:00",
+                theme: "VERSO UN NUOVO ANNO",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "17:00 / 22:00", text: "DJ SET." },
+                    { time: "19:00 - 20:00", text: "I sogni dei Bambini — Scrivi il tuo desiderio, appendilo all'albero e crea i buoni propositi per il 2027.", highlight: true }
+                ]
+            },
+            {
+                id: "31-dic",
+                dayNum: "31",
+                monthShort: "Dic",
+                monthFull: "DICEMBRE",
+                hours: "10:30 / 17:00",
+                theme: "ASPETTANDO IL NUOVO ANNO",
+                schedule: [
+                    { time: "10:30 - 17:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale - Mercatini di Natale." },
+                    { time: "10:30 - 17:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "10:30 / 17:00", text: "DJ SET." },
+                    { time: "14:00 - 17:00", text: "L'ultimo Aperitivo dell'anno.", highlight: true }
+                ]
+            },
+            {
+                id: "01-gen",
+                dayNum: "01",
+                monthShort: "Gen",
+                monthFull: "GENNAIO",
+                hours: "17:00 / 22:00",
+                theme: "UN ANNO DI MAGIA",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale." },
+                    { time: "17:00 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "17:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "02-gen",
+                dayNum: "02",
+                monthShort: "Gen",
+                monthFull: "GENNAIO",
+                hours: "10:30 / 22:00",
+                theme: "MILLE LUCI E MAGIA",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale." },
+                    { time: "10:30 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "10:30 - 12:30 / 16:00 - 18:00", text: "Il Presepe Vivente.", highlight: true },
+                    { time: "17:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "03-gen",
+                dayNum: "03",
+                monthShort: "Gen",
+                monthFull: "GENNAIO",
+                hours: "10:30 / 22:00",
+                theme: "UN VILLAGGIO DI EMOZIONI",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale." },
+                    { time: "10:30 - 22:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "10:30 - 12:30 / 16:00 - 18:00", text: "Il Presepe Vivente.", highlight: true },
+                    { time: "17:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "04-gen",
+                dayNum: "04",
+                monthShort: "Gen",
+                monthFull: "GENNAIO",
+                hours: "17:00 / 22:00",
+                theme: "UN NATALE SENZA FINE",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale." },
+                    { time: "17:00 / 22:00", text: "DJ SET." },
+                    { time: "18:00 / 19:00", text: "Caccia al tesoro di Natale — Alla ricerca degli indizi nascosti dagli elfi.", highlight: true }
+                ]
+            },
+            {
+                id: "05-gen",
+                dayNum: "05",
+                monthShort: "Gen",
+                monthFull: "GENNAIO",
+                hours: "17:00 / 22:00",
+                theme: "ASPETTANDO LA BEFANA",
+                schedule: [
+                    { time: "17:00 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa di Babbo Natale." },
+                    { time: "17:00 - 22:00", text: "La Befana Racconta — Storie, dolcetti e filastrocche per i più piccoli.", highlight: true },
+                    { time: "17:00 / 22:00", text: "DJ SET." }
+                ]
+            },
+            {
+                id: "06-gen",
+                dayNum: "06",
+                monthShort: "Gen",
+                monthFull: "GENNAIO",
+                hours: "10:30 / 22:00",
+                theme: "ARRIVA LA BEFANA",
+                schedule: [
+                    { time: "10:30 - 22:00", text: "Apertura Cancelli e Inizio Attività: Percorso Incantato - Laboratorio incantato - La Casa della Befana." },
+                    { time: "10:30 - 17:00", text: "Apertura Borgo Dei Sapori (Streetfood con le attività Capuane)." },
+                    { time: "11:00 - 22:00", text: "ARRIVA LA BEFANA PER I BIMBI — Dolcetti per i più piccoli e tante foto e selfie.", highlight: true },
+                    { time: "17:00 / 22:00", text: "DJ SET." }
+                ]
+            }
+        ];
+
+        let activeDayIndex = 0;
+
+        /**
+         * Crea i 19 tasti cliccabili nella griglia superiore
+         */
+        function buildDayButtons() {
+            const grid = document.getElementById("days-buttons-grid");
+            grid.innerHTML = "";
+
+            programDays.forEach((day, index) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.dataset.index = index;
+                btn.setAttribute("aria-label", `Programma del ${day.dayNum} ${day.monthFull}`);
+                btn.className = "day-selector-btn flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl border transition-all duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-antique-500";
+                
+                btn.innerHTML = `
+                    <span class="font-christmas text-xl sm:text-2xl font-bold leading-none">${day.dayNum}</span>
+                    <span class="text-[11px] font-bold uppercase tracking-wider mt-0.5">${day.monthShort}</span>
+                `;
+
+                btn.addEventListener("click", () => {
+                    selectDay(index, true);
+                });
+
+                grid.appendChild(btn);
+            });
+        }
+
+        /**
+         * Aggiorna lo stato attivo dei tasti e mostra il programma del giorno scelto
+         */
+        function selectDay(index, shouldScroll = false) {
+            if (index < 0 || index >= programDays.length) return;
+            activeDayIndex = index;
+            const day = programDays[index];
+
+            // Aggiorna lo stile visivo dei 19 tasti sul pannello notturno
+            document.querySelectorAll(".day-selector-btn").forEach((btn, idx) => {
+                const isSelected = idx === activeDayIndex;
+                btn.setAttribute("aria-pressed", isSelected ? "true" : "false");
+
+                if (isSelected) {
+                    btn.className = "day-selector-btn flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl border-2 border-antique-300 bg-crimson-800 text-ivory-50 shadow-[0_0_18px_rgba(226,180,79,0.45)] scale-105 transition-all duration-200 cursor-pointer focus:outline-none";
+                } else {
+                    btn.className = "day-selector-btn flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl border border-antique-400/30 bg-evergreen-900/75 hover:bg-evergreen-800 hover:border-antique-400/70 text-ivory-100 transition-all duration-200 cursor-pointer focus:outline-none";
+                }
+            });
+
+            // Aggiorna pulsanti Precedente / Successivo e contatore
+            const prevBtn = document.getElementById("btn-prev-day");
+            const nextBtn = document.getElementById("btn-next-day");
+            const counterBadge = document.getElementById("day-counter-badge");
+
+            prevBtn.disabled = activeDayIndex === 0;
+            nextBtn.disabled = activeDayIndex === programDays.length - 1;
+            counterBadge.textContent = `${day.dayNum} ${day.monthFull}`;
+
+            // Renderizza in primo piano solo il programma del giorno selezionato
+            const displayContainer = document.getElementById("selected-day-display");
+            const rowsHtml = day.schedule.map(item => `
+                <li class="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-5 py-3.5 border-b border-ivory-200 last:border-b-0 ${item.highlight ? "bg-crimson-900/[0.045] -mx-3 sm:-mx-4 px-3 sm:px-4 rounded-2xl" : ""}">
+                    <span class="font-christmas font-bold text-lg sm:text-xl text-crimson-800 sm:w-56 shrink-0">
+                        ${item.highlight ? '<i class="fa-solid fa-star text-antique-500 mr-2 text-xs align-middle"></i>' : '<i class="fa-solid fa-snowflake text-antique-500/80 mr-2 text-xs align-middle"></i>'}${item.time}
+                    </span>
+                    <span class="text-sm sm:text-base leading-relaxed ${item.highlight ? "font-bold text-crimson-950" : "text-crimson-950/90 font-medium"}">
+                        ${item.text}
+                    </span>
+                </li>
+            `).join("");
+
+            displayContainer.innerHTML = `
+                <article class="animate-day-reveal day-card-frame rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+                    <!-- Fregio decorativo natalizio -->
+                    <div class="hidden sm:flex absolute -right-6 -bottom-6 w-36 h-36 rounded-full border border-antique-500/15 items-center justify-center pointer-events-none select-none opacity-45">
+                        <i class="fa-solid fa-star text-6xl text-antique-400/25"></i>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row md:items-start gap-6 sm:gap-8 relative z-10">
+                        
+                        <!-- Cartiglio Data & Orario di Apertura -->
+                        <div class="flex md:flex-col items-center justify-between md:justify-center bg-crimson-900 text-ivory-50 rounded-2xl px-5 py-4 sm:px-6 sm:py-5 md:w-44 shrink-0 border-2 border-antique-400/60 shadow-md">
+                            <div class="flex md:flex-col items-baseline md:items-center gap-2.5 md:gap-0">
+                                <span class="font-christmas text-4xl sm:text-5xl font-bold text-antique-300 leading-none">
+                                    ${day.dayNum}
+                                </span>
+                                <span class="font-christmas text-xl sm:text-2xl font-bold tracking-wider uppercase text-ivory-50 md:mt-1">
+                                    ${day.monthFull}
+                                </span>
+                            </div>
+                            <div class="md:mt-3.5 md:pt-3 md:border-t md:border-antique-400/30 text-right md:text-center">
+                                <span class="block text-[11px] uppercase tracking-widest text-antique-300 font-semibold">
+                                    Orario Apertura
+                                </span>
+                                <span class="font-bold text-sm sm:text-base text-ivory-50 whitespace-nowrap">
+                                    ${day.hours}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Titolo del Giorno & Elenco Appuntamenti -->
+                        <div class="flex-1">
+                            <h2 class="font-christmas font-bold text-2xl sm:text-4xl text-crimson-900 pb-3.5 mb-3 border-b border-antique-500/35 leading-snug">
+                                “${day.theme}”
+                            </h2>
+                            <ul>
+                                ${rowsHtml}
+                            </ul>
+                        </div>
+
+                    </div>
+                </article>
+            `;
+
+            if (shouldScroll) {
+                displayContainer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            }
+        }
+
+        /**
+         * Animazione soffice e leggera della neve invernale su Canvas
+         */
+        function initSnowfall() {
+            const canvas = document.getElementById("snow-canvas");
+            if (!canvas) return;
+            const ctx = canvas.getContext("2d");
+
+            let width = canvas.width = window.innerWidth;
+            let height = canvas.height = window.innerHeight;
+
+            const flakeCount = width < 640 ? 45 : 80;
+            const flakes = Array.from({ length: flakeCount }, () => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                r: Math.random() * 2.4 + 0.8,
+                speedY: Math.random() * 0.7 + 0.25,
+                speedX: Math.random() * 0.4 - 0.2,
+                opacity: Math.random() * 0.55 + 0.2
+            }));
+
+            window.addEventListener("resize", () => {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            });
+
+            function animateSnow() {
+                ctx.clearRect(0, 0, width, height);
+                for (let i = 0; i < flakes.length; i++) {
+                    const f = flakes[i];
+                    ctx.beginPath();
+                    ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255, 252, 240, ${f.opacity})`;
+                    ctx.fill();
+
+                    f.y += f.speedY;
+                    f.x += f.speedX + Math.sin(f.y * 0.012) * 0.2;
+
+                    if (f.y > height + 5) {
+                        f.y = -5;
+                        f.x = Math.random() * width;
+                    }
+                    if (f.x > width + 5) f.x = -5;
+                    if (f.x < -5) f.x = width + 5;
+                }
+                requestAnimationFrame(animateSnow);
+            }
+
+            animateSnow();
+        }
+
+        window.onload = function () {
+            initSnowfall();
+            buildDayButtons();
+            selectDay(0, false);
+
+            document.getElementById("btn-prev-day").addEventListener("click", () => {
+                if (activeDayIndex > 0) {
+                    selectDay(activeDayIndex - 1, true);
+                }
+            });
+
+            document.getElementById("btn-next-day").addEventListener("click", () => {
+                if (activeDayIndex < programDays.length - 1) {
+                    selectDay(activeDayIndex + 1, true);
+                }
+            });
+        };
+    </script>
+</body>
+</html>
